@@ -1,6 +1,0 @@
-@CQRS_Manual_HostAddress = http://localhost:5024
-
-GET {{CQRS_Manual_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
